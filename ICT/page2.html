@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOBLE GASES</title>
+</head>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+
+h1 {
+    text-align: center;
+}
+p {
+    text-align: center;
+}
+form {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 10px;
+  text-align: center;
+}
+
+label {
+    padding: 12px;
+}
+
+input[type=text] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+
+}
+</style>
+<body>
+
+    <div id="navbar">
+        <ul>
+            <li><a href="index.html">ABOUT ME</a></li>
+            <li><a href="page1.html">DATA BASE</a></li>
+            <li><a href="page2.html">NOBLE GASES</a></li>
+            <li><a href="page3.html">FRIENDS</a></li>
+        </ul>
+    </div>
+    <div class="container d-flex justify-content-center align-items-center">
+      <div class="bg-white white-box">
+
+        <h2>
+          NOBLE GAS INFO
+        </h2>
+
+        <p style="text-align: center;">See information on this noble gas.</p><br>
+
+        <img src="noblegases.png" alt="noble gases img">
+
+        <p>Case sensitive!</p>
+
+        <br>
+
+        <p class="mb-0">Insert Noble Gas:</p>
+
+        <input type="text" id="gas-input" class="form-control" placeholder="e. g. Ne">
+
+        <button id="check-btn" class="btn btn-primary mt-3 center" style="text-align: center;">
+          GET INFO
+        </button>
+
+        <div id="result"></div>
+
+      </div>
+    </div>
+
+    <script type="py" src="page2.py"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
